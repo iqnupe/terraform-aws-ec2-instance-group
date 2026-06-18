@@ -1,0 +1,4 @@
+version: 1.0.0
+tag: 1.0.0
+source: cloudposse/terraform-aws-ec2-instance-group
+registry: https://registry.terraform.io/modules/cloudposse/ec2-instance-group/aws/1.0.0
